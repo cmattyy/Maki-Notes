@@ -43,4 +43,4 @@
 - Mexus is flying around the base, very giddy
 	- It feels weird seeing him so energetic
 
-- 
+- Osin looks out the window down at t
