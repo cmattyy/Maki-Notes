@@ -125,4 +125,6 @@
 
 - Osin flies into the sky going straight into the clouds and above in half a second
 - Osin floats above the clouds for a bit
-- Osin looks behin
+- Osin looks behind him
+
+- There's
