@@ -64,3 +64,5 @@
 
 - Vola (tired): "Hi..."
 - Osin: "Hey"
+- Vola (tired): "How're you"
+- Osin: "Good quest"
