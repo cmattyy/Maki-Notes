@@ -35,3 +35,4 @@
 - Peno has gotten more quiet
 
 - Osin looks over at her and she lets go of him
+- Osin 
