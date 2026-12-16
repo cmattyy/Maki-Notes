@@ -5531,7 +5531,7 @@ The Sou-het village is usually where I get ingredients
 
 - Sinco looks over at Osin
 
-- Sinco (tired): "Next time you're more powerful then everyone..."
+- Sinco (tired): "Next time you're more powerful than everyone..."
 - Sinco (tired): "Please make sure you finish the job"
 - Osin: "..."
 
