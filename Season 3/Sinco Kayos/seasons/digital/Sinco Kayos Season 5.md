@@ -90,7 +90,6 @@
 - Osin charges first, appearing behind Vola
 - Vola sensed it and kicks Osin in the chest
 - Osin grabs Volas leg and spins him round and round
-
 - Vola fires an energy blast at Osins face
 - Osin lets go of Vola and both of them go flying backward
 - Osin is stumbling backwards
@@ -98,4 +97,4 @@
 - Osin tries to strike Vola while they're charging at him
 - Vola ducks under Osin, causing his strike to miss and Vola kicks him upward
 - Vola grabs Osins leg before he goes up too far and throws him
-- Osin rolls i
+- Osin rolls on the ground
