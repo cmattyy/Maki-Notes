@@ -112,4 +112,5 @@
 - Osin grabs Volas hand and helps them up
 - Sinco claps
 
-- Sinco: "That was a cool move O"
+- Sinco: "That was a cool move Osy"
+- Osin: "I told you to stop c"
