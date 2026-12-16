@@ -1478,7 +1478,8 @@ The Sou-het village is usually where I get ingredients
 - By the end of the day everyone in the HQ (except Tirok) eventually got some pie
 	- Tirok doesn't need to eat and never programmed functionality into himself to process food
 
-- At 10 pm, Tirok finishes the Super Human Energy Liquid (SHEL) Tracker
+- At 10 pm, Tirok finishes the Super Human Energy (SHE) Tracker
+	- Ocpi considers it a dumb name and really wants to come up with a new 
 
 - The closest reading is in North Nual
 - Osin, Vola, Mexus, and Anger-Fuel are going to North Nual to end this
