@@ -1263,7 +1263,7 @@
 
 - Osin: "Hey dad"
 - Tirok: "?"
-- Osin: "Can you make a tracker that can track th?"
+- Osin: "Can you make a tracker that can track Super Human Energy?"
 - Tirok: "Probably"
 - Tirok: "It'll take a bit though"
 - Osin: "Oh come on"
