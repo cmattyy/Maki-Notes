@@ -6,10 +6,10 @@
 
 - 4 days have passed since the Trump Card Duo confrontation
 
-- Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy radar that shows a numerical value for different energy signatures (known as the relation score / resc in this case)
+- Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy radar watch that measur (known as the relation score / resc in this case)
 	- Ocpi is used as the base at 1
 	- Sinco has a resc of 94 (so he's 94x Ocpis power)
-	- Mexus has a resc of 61
+	- Mexus has a resc of 65
 	- Osin has a resc of 53
 	- Vola has a resc of 42
 	- Tervi has a resc of 0.96
