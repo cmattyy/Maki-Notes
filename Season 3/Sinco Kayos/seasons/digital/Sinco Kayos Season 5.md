@@ -32,7 +32,7 @@
 - March 11th, 3 AKA
 
 - Osin wakes up in Penos room, wrapped in Penos arms
-- Over the last 2 days she has gotten m
+- Over the last 2 days she has gotten more quiet ever since she changed up her hairstyle to be something she
 
 - Osin looks over at her and she lets go of him
 - Osin gets out of the bed, gets his clothes back on, and leaves
