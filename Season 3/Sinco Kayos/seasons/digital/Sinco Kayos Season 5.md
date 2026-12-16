@@ -78,7 +78,7 @@
 - March 12th, 3 AKA
 
 - Osin and Vola are training outside
-- Sinco is watching with Anger-Fuel
+- Sinco is watching
 	- Sincos look is different (probably because of his Posupri )
 		- His hair is back to pointing downwards
 		- His wings are gone
@@ -115,3 +115,5 @@
 - Sinco: "That was a cool move Osy"
 - Osin (sourly): "I told you to stop calling me that"
 - Sinco: "What? So only Peno can give you nicknames?"
+
+- Anger-Fuel reveals
