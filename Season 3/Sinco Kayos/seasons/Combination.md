@@ -749,7 +749,6 @@
 - Anger-Fuel: "The fuck was that?"  
 - Volatile: "Erratic Euphoria."
 
-#season3 #sinco #sincoau #kayos
 # Part 38
 
 - November 4th, 53 A.S.G.  
@@ -1790,7 +1789,6 @@ And nothing else
 - Sinco: "Yeah"  
 - Sinco: "We won"
 
-#season3 #sinco #sincoau #kayos
 # Part 78
 
 - May 8th, 1 AKA (After Kayos Attack)
@@ -3587,7 +3585,6 @@ Sinco grabs the center figures hand
 - Vola: "It feels weird to understand it and then my stomach gets upset"
 - Osin: "Ew"
 
-#season3 #sinco #sincoau #kayos
 # Part 116
 
 - March 3rd, 3 AKA
