@@ -94,4 +94,6 @@
 - Osin lets go of Vola and both of them go flying backward
 - Osin is stumbling backwards
 - Vola recomposes and charges at Osin
-- Osin tries to strike Vola while they're charging at him but they duck under and kicks him upward
+- Osin tries to strike Vola while they're charging at him
+- Vola ducks under Osin, causing his strike to miss and Vola kicks him upward
+- Vola grabs Osins leg before he goes up
