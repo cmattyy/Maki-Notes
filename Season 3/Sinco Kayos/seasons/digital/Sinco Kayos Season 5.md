@@ -85,4 +85,6 @@
 
 - Osin and Vola both get ready to spar
 - They both chow on a bien pill and get ready
-- 
+
+- Osin charges first, appearing behind Vola
+- Vola
