@@ -8,4 +8,4 @@
 	- The Shafen is trying to work as a replacement heart
 	- His body still runs on blood, not power
 - Whatever Osin was meant to get from the SHEL hasn't come yet
-- M
+- Mexus 
