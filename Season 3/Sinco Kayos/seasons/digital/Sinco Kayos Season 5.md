@@ -92,5 +92,6 @@
 
 - Vola fires an energy blast at Osins face
 - Osin lets go of Vola and both of them go flying backward
-- Osin is st
-- Vola recomposes faster and charges at Osin
+- Osin is stumbling backwards
+- Vola recomposes and charges at Osin
+- Osin tries to strike Vola while they're charging at him
