@@ -67,4 +67,4 @@
 - Vola (tired): "How're you"
 - Osin: "Good question"
 - Osin: "I don't really know"
-- Osin: "I feel frustrated, worried, bored, and irritated all "
+- Osin: "I feel frustrated, worried, bored, and irritated all at once"
