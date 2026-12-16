@@ -123,4 +123,4 @@
 - Osin (irritated): "Stop."
 - Sinco: "Awww, Osy got a girlfriend"
 
-- Osin flies into the sky going straight into the clouds in a second
+- Osin flies into the sky going straight into the clouds in half a second
