@@ -75,7 +75,7 @@
 
 # Part 153
 
-- March 1th, 3 AKA
+- March 12th, 3 AKA
 
 - Osin and Vola are training outside
 - Sinco is watching
@@ -98,4 +98,4 @@
 - Osin tries to strike Vola while they're charging at him
 - Vola ducks under Osin, causing his strike to miss and Vola kicks him upward
 - Vola grabs Osins leg before he goes up too far and throws him
-- 
+- Osin rolls i
