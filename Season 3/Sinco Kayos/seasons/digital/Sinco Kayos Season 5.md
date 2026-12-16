@@ -3,4 +3,4 @@
 # Part 151
 
 - March 11th, 3 AKA
-- 4 days have passed
+- 4 days have passed since the Trump Card Duo confrontation
