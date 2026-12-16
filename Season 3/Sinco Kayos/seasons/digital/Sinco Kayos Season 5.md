@@ -31,5 +31,6 @@
 
 - March 11th, 3 AKA
 
-- Osin wakes up in Penos room
-- Peno has been quiet 
+- Osin wakes up in Penos room, wrapped in Penos arms
+- Peno has gotten more quiet
+- Osin looks over at her and she 
