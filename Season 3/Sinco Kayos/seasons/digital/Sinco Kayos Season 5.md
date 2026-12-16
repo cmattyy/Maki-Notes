@@ -60,4 +60,7 @@
 - Osin flies back into the HQ
 
 - Osin heads to the 1st floor
-- Vola is laying on te
+- Vola is laying on the floor
+
+- Vola (tired): "Hi..."
+- Osin (tired)
