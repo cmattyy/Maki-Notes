@@ -70,3 +70,7 @@
 - Osin: "I feel frustrated, worried, bored, and irritated all at once"
 - Vola: "..."
 - Vola: "Wanna train with me?"
+- Osin: "Sure"
+
+# Part 153
+
