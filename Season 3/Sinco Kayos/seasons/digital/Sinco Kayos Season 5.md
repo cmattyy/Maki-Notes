@@ -77,4 +77,7 @@
 
 - Hours have passed
 - Osin and Vola are training outside now
-- 
+- Sinco is watching
+	- His hair is back to pointing downwards
+	- His wings are gone
+	- His eyes are
