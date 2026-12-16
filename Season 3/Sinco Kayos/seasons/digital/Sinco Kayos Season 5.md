@@ -71,7 +71,7 @@
 - Osin (jaded): "I feel frustrated, worried, bored, and irritated all at once"
 - Vola: "..."
 - Vola: "Wanna train with me?"
-- Osin (): "Sure"
+- Osin (a little bit more energeticly): "Sure"
 
 # Part 153
 
@@ -92,3 +92,5 @@
 
 - Vola fires an energy blast at Osins face
 - Osin lets go of Vola and both of them go flying backward
+- Osin is st
+- Vola recomposes faster and charges at Osin
