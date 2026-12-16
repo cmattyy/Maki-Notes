@@ -43,7 +43,8 @@
               "title": "Sinco Kayos Season 5"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -225,8 +226,9 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "4f0191d42fa8f604",
+  "active": "cfaa2e108c896c24",
   "lastOpenFiles": [
+    "240_words_to_describe_someones_tone_slash_voice.png",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 5.md",
     "Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
@@ -239,7 +241,6 @@
     "Season 3/Sinco Kayos/lore/Sinco Kayos Timeline.md",
     "a.md",
     "Season 3/Sinco Kayos/lore/Sinco Kayos Lore.md",
-    "240_words_to_describe_someones_tone_slash_voice.png",
     "Season 3/Nitchi/Nitchi.md",
     "Season 2/KesVerse/Worldbuilding/KesVerse Realms.md",
     "Season 2/KesVerse/Worldbuilding/Kesumel.md",
@@ -253,7 +254,6 @@
     "Season 2/KesVerse/Stories/Season 1/A Dark Time.md",
     "Season 2/KesVerse/Organizers/KesVerse Seasons.md",
     "Season 2/KesVerse/Organizers/KesVerse Worldbuilding.md",
-    "Season 2/KesVerse/Organizers/Ige Language.md",
     "Season 3/Sinco Kayos/lore",
     "Season 3/Sinco Kayos/seasons",
     "Season 3/Sinco Kayos/seasons/physical/season 1/37.jpg",

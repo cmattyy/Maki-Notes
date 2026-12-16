@@ -64,7 +64,7 @@
 - Vola is laying on the floor
 
 - Vola (tired): "Hi..."
-- Osin: "Hey"
+- Osin (): "Hey"
 - Vola (tired): "How're you"
 - Osin: "Good question"
 - Osin: "I don't really know"
