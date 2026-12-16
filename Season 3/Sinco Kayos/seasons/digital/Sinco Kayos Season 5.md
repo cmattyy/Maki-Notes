@@ -39,4 +39,5 @@
 
 - Peno puts the cover over her as Osin leaves
 
-- Osin goes u
+- Osin goes upstairs to the 5th floor
+- 
