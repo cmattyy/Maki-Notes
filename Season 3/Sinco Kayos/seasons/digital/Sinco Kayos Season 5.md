@@ -26,6 +26,7 @@
 
 - Tervi and Tirok created a power suppression wristband
 	- Primarily for Sinco so that the Shafen doesn't make more power and make him more sick
+	- 
 
 # Part 152
 
