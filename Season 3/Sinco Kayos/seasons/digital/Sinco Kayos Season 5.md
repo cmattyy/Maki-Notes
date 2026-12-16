@@ -16,4 +16,5 @@
 	- Mexus has a resc of 61
 	- Osin has a resc of 53
 	- Vola has a resc of 42
-	- Tervi has a resc of 0.9
+	- Tervi has a resc of 0.96
+	- Tirok cannot be measured, it looks for energy from organics
