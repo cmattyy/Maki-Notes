@@ -124,7 +124,8 @@
 - Sinco: "Awww, Osy got a girlfriend"
 
 - Osin flies into the sky going straight into the clouds and above in half a second
-- Osin floats above the clouds for a bit
+- Osin floats above the clouds for a while
 - Osin looks behind him
 
 - There's darkness approaching from far north
+- 
