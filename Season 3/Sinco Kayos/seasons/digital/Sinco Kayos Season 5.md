@@ -101,4 +101,6 @@
 - Vola dodges them easily
 - Osin snaps
 - The energy blasts speed towards Vola
-- Vola tries to dod
+- Vola tries to dodge them but they follow them and hit them
+
+- Vola 
