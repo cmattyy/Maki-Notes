@@ -10,6 +10,7 @@
 
 [Sinco Kayos Season 4](seasons/digital/Sinco%20Kayos%20Season%204.md)
 
+[Sinco Kayos Season 5](digital/Sinco%20Kayos%20Season%205.md)
 ## Google Docs
 
 [Sinco Kayos Season 1](https://docs.google.com/document/d/1nmGSEILC_XFxRIdMsLdz5wqkCV_imWRFblbLGmUDDSQ/edit?usp=sharing)
