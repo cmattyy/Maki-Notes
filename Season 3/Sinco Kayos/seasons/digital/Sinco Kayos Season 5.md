@@ -9,4 +9,4 @@
 	- His body still runs on blood, not power
 - Whatever Osin was meant to get from the SHEL hasn't come yet
 - Mexus has primarily grown stronger
-- Tirok & Ocpi have turned the Super Human Energy Tracker into 
+- Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy detector that shows a numerical 
