@@ -59,4 +59,5 @@
 
 - Osin flies back into the HQ
 
-- Osin hears someone in the
+- Osin heads to the 1st floor
+- Vola is laying on te
