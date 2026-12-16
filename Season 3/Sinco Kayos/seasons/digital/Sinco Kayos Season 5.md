@@ -14,4 +14,6 @@
 	- Ocpi is used as the base at 1
 	- Sinco has a resc of 94 (so he's 94x Ocpis power)
 	- Mexus has a resc of 61
-	- Osin has a r
+	- Osin has a resc of 53
+	- Vola has a resc of 42
+	- Tervi
