@@ -43,4 +43,5 @@
 - Mexus is flying around the base, very giddy
 	- It feels weird seeing him so energetic
 
-- Osin looks out the window down at t
+- Osin looks out the window down at the ground
+- Tirok, Ocpi, and Tervi are working on the spaceship
