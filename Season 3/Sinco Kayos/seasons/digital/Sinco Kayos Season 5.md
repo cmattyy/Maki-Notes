@@ -47,4 +47,5 @@
 - Tirok, Ocpi, and Tervi are working on the spaceship
 - Osin jumps out the window and flies down towards them
 
-- Osin: "You've been working on this for a week at this point"
+- Osin: "You've been working on this for a week"
+- Osin: "Do you "
