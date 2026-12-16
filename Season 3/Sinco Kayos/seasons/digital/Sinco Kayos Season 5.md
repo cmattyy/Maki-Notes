@@ -10,6 +10,7 @@
 	- His body still runs on blood, not power
 - Whatever Osin was meant to get from the SHEL hasn't come yet
 - Mexus has primarily grown stronger
-- Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy detector that shows a numerical value (known as the relation score in this case)
+- Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy radar that shows a numerical value for different energy signatures (known as the relation score / (rescore) in this case)
 	- Ocpi is used as the base at 1
 	- Sinco has a relation score of 94 (so he's 94x Ocpis power)
+	- 
