@@ -2,9 +2,9 @@
 
 # Part 151
 
-- March 11th, 3 AKA
+- March 10th, 3 AKA
 
-- 4 days have passed since the Trump Card Duo confrontation
+- 3 days have passed since the Trump Card Duo confrontation
 
 - Tirok and Ocpi have turned the Super Human Energy Tracker into a general energy radar watch that measures it and shows a number (called a Relation Score / Resk)
 	- Ocpi is used as the base at 1
@@ -29,4 +29,6 @@
 
 # Part 152
 
-- 
+- March 11th, 3 AKA
+
+- Osin wakes up in Penos room
