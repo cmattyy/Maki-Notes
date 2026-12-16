@@ -113,4 +113,4 @@
 - Sinco claps
 
 - Sinco: "That was a cool move Osy"
-- Osin: "I told you to stop c"
+- Osin (ticked off): "I told you to stop calling me that"
