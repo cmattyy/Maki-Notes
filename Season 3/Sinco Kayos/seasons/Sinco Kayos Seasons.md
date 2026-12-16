@@ -2,11 +2,16 @@
 
 ## Obsidian
 
+[Sinco Kayos Season 1](digital/Sinco%20Kayos%20Season%201.md)
 
+[Sinco Kayos Season 2](digital/Sinco%20Kayos%20Season%202.md)
 
+[Sinco Kayos Season 3](digital/Sinco%20Kayos%20Season%203.md)
 
+[Sinco Kayos Season 4](digital/Sinco%20Kayos%20Season%204.md)
 
 [Sinco Kayos Season 5](digital/Sinco%20Kayos%20Season%205.md)
+
 ## Google Docs
 
 [Sinco Kayos Season 1](https://docs.google.com/document/d/1nmGSEILC_XFxRIdMsLdz5wqkCV_imWRFblbLGmUDDSQ/edit?usp=sharing)
