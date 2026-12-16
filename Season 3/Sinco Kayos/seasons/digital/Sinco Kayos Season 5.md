@@ -74,4 +74,6 @@
 
 # Part 153
 
+- Hours have passed
+- Osin and Vola are training outside now
 - 
