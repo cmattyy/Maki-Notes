@@ -84,4 +84,5 @@
 		- His eyes are black again
 
 - Osin and Vola both get ready to spar
-
+- They both chow on a bien pill and get ready
+- 
