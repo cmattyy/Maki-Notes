@@ -103,6 +103,7 @@
 - The energy blasts speed towards Vola
 - Vola tries to dodge them but they follow them and hit them
 
-- Vola is knocked back and lays on the 
-
+- Vola is knocked back and lays on the ground for a while
 - Osin walks towards Vola
+
+- Vola (muffled): "You win..."
