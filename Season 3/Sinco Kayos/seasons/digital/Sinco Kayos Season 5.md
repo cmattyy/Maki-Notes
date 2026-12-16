@@ -14,6 +14,7 @@
 	- Osin has a Resk of 53
 	- Vola has a Resk of 42
 	- Tervi has a Resk of 0.96
+	- Anger-Fuel has a Resk of 13.6
 
 - More about Sincos sickness has been discovered
 	- The Shafen is trying to work as a replacement heart
