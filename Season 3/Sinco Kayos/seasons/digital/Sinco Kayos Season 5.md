@@ -99,4 +99,5 @@
 - Vola grabs Osins leg before he goes up too far and throws him
 - Osin rolls on the ground and fires 4 energy blasts at Vola
 - Vola dodges them easily
-- Osin snaps 
+- Osin snaps
+- The energy blasts go backwards at Vola
