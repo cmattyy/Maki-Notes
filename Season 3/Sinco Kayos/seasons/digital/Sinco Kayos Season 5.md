@@ -64,14 +64,14 @@
 - Vola is laying on the floor
 
 - Vola (tired): "Hi..."
-- Osin (): "Hey"
+- Osin (jaded): "Hey"
 - Vola (tired): "How're you"
-- Osin: "Good question"
-- Osin: "I don't really know"
-- Osin: "I feel frustrated, worried, bored, and irritated all at once"
+- Osin (jaded): "Good question"
+- Osin (jaded): "I don't really know"
+- Osin (jaded): "I feel frustrated, worried, bored, and irritated all at once"
 - Vola: "..."
 - Vola: "Wanna train with me?"
-- Osin: "Sure"
+- Osin (): "Sure"
 
 # Part 153
 
