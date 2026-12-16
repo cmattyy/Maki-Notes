@@ -53,4 +53,6 @@
 - Osin: "Can we use the Super Human liquid shit that the duo harvested?"
 - Tirok: "Probably..."
 - Tirok: "But yall gotta stop them"
-- Tirok: "It's "
+- Tirok: "It's been 4 days..."
+- Tirok: "They might've gotten way stronger now"
+- Osin: "..."
