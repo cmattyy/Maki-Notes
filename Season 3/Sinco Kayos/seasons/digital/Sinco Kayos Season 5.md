@@ -58,3 +58,5 @@
 - Osin: "..."
 
 - Osin flies back into the HQ
+
+- Osin hears someone in the
