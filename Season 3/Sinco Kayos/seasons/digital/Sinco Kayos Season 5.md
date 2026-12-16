@@ -115,7 +115,9 @@
 - Sinco: "That was a cool move Osy"
 - Osin (sourly): "I told you to stop calling me that"
 - Sinco: "What? So only Peno can give you nicknames?"
+- Osin (irritated): "She-"
 
 - Anger-Fuel reveals himself from behind Sinco
 
-- Anger-Fuel: "You"
+- Anger-Fuel: "You pickin' favorites Osy?"
+- Osin (irrit): "Stop."
