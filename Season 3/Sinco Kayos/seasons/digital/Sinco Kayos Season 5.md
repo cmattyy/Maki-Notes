@@ -24,7 +24,7 @@
 - Whatever Osin was meant to get from the SHEL hasn't come yet
 - Mexus has primarily grown stronger
 
-- Tervi and Tirok created a power suppression wristband
+- Tervi and Tirok created a power suppression wristband ( They call it the Posupri )
 	- Primarily for Sinco so that the Shafen doesn't make more power and make him more sick
 	- 
 
@@ -78,7 +78,7 @@
 - Hours have passed
 - Osin and Vola are training outside now
 - Sinco is watching
-	- His look is different (probably because of the Posupri )
+	- His look is different (probably because of his Posupri )
 		- His hair is back to pointing downwards
 		- His wings are gone
 		- His eyes are black again
