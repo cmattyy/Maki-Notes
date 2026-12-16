@@ -15,7 +15,7 @@
 	- Vola has a Resk of 42
 	- Tervi has a Resk of 0.96
 	- Anger-Fuel has a Resk of 13.6
-	- Peno has a Resk is 
+	- Peno has a Resk i
 
 - More about Sincos sickness has been discovered
 	- The Shafen is trying to work as a replacement heart
