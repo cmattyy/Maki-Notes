@@ -4,7 +4,7 @@
 - March 3rd, 3 AKA
 
 - The Earth is silent, not in death, but of events
-- Restoration efforts by The Order Bringers have speed up
+- Restoration efforts by The Order Bringers have sped up
 
 - Millions of villages live across the entire world now
 - The population has risen up to about 7 million
