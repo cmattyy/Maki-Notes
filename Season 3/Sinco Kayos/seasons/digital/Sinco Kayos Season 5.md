@@ -116,4 +116,6 @@
 - Osin (sourly): "I told you to stop calling me that"
 - Sinco: "What? So only Peno can give you nicknames?"
 
-- Anger-Fuel reveals
+- Anger-Fuel reveals himself from behind Sinco
+
+- Anger-Fuel: "You"
