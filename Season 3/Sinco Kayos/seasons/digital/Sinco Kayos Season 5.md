@@ -78,7 +78,7 @@
 - Hours have passed
 - Osin and Vola are training outside now
 - Sinco is watching
-	- His look is different (probably because of the power suppression wristband (po) )
+	- His look is different (probably because of the power suppression wristband,(posu-prist) )
 		- His hair is back to pointing downwards
 		- His wings are gone
 		- His eyes are black again
