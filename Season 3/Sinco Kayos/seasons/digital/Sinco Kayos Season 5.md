@@ -121,4 +121,4 @@
 
 - Anger-Fuel: "You pickin' favorites Osy?"
 - Osin (irritated): "Stop."
-- Sinco: "Awww, Osy got a girlfriend"
+- Anger-Fuel: "Awww, Osy got a girlfriend"
