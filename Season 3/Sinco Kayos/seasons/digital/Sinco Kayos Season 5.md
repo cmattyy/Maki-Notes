@@ -50,4 +50,6 @@
 - Osin: "You've been working on this for a week"
 - Osin: "What's going on?"
 - Tirok: "The overall ship is done, we just need some final tweaks and fuel"
-- Osin: "Can we use the Super Human liquid"
+- Osin: "Can we use the Super Human liquid shit that the duo harvested?"
+- Tirok: "Probably..."
+- Tirok: "But yall god "
