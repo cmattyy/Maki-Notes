@@ -69,4 +69,4 @@
 - Osin: "I don't really know"
 - Osin: "I feel frustrated, worried, bored, and irritated all at once"
 - Vola: "..."
-- Vola: "Wanna tr"
+- Vola: "Wanna train with me?"
