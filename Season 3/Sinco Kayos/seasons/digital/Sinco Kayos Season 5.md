@@ -33,4 +33,5 @@
 
 - Osin wakes up in Penos room, wrapped in Penos arms
 - Peno has gotten more quiet
-- Osin looks over at her and she 
+
+- Osin looks over at her and she lets go of him
