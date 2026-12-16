@@ -110,4 +110,6 @@
 
 - Osin giggles
 - Osin grabs Volas hand and helps them up
-- 
+- Sinco claps
+
+- Sinco: "That was a cool move Os"
