@@ -107,3 +107,7 @@
 - Osin walks towards Vola
 
 - Vola (muffled): "You win..."
+
+- Osin giggles
+- Osin grabs Volas hand and helps them up
+- 
