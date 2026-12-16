@@ -52,4 +52,5 @@
 - Tirok: "The overall ship is done, we just need some final tweaks and fuel"
 - Osin: "Can we use the Super Human liquid shit that the duo harvested?"
 - Tirok: "Probably..."
-- Tirok: "But yall god "
+- Tirok: "But yall gotta stop them"
+- Tirok: "It's "
