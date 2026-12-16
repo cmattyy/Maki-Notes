@@ -45,4 +45,6 @@
 
 - Osin looks out the window down at the ground
 - Tirok, Ocpi, and Tervi are working on the spaceship
-- Osin jumps out the window and flies down
+- Osin jumps out the window and flies down towards them
+
+- 
