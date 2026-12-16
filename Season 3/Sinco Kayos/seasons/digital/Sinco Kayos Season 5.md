@@ -127,4 +127,4 @@
 - Osin floats above the clouds for a bit
 - Osin looks behind him
 
-- There's darkness
+- There's darkness approaching
