@@ -19,4 +19,4 @@
 
 [Sinco Kayos Season 3](https://docs.google.com/document/d/18gI80qsUj2g20MpOH454QzmVQfTUiAfQodGJk7Df0Mw/edit?usp=sharing)
 
-[Sinco Kayos Season 4]([https://docs.google.com/document/d/1DRy-Hcudv3CwncjBsnsKQfo52e8WeOmtstdHJ2ssfpg/edit?usp=sharing](https://docs.google.com/document/d/1DRy-Hcudv3CwncjBsnsKQfo52e8WeOmtstdHJ2ssfpg/edit?usp=sharing))
+[Sinco Kayos Season 4]([https://docs.google.com/document/d/1DRy-Hcudv3CwncjBsnsKQfo52e8WeOmtstdHJ2ssfpg/edit?usp=sharing]
