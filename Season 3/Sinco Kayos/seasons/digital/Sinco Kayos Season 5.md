@@ -16,4 +16,4 @@
 	- Mexus has a resc of 61
 	- Osin has a resc of 53
 	- Vola has a resc of 42
-	- Tervi
+	- Tervi has a resc of 0.9
