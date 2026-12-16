@@ -83,4 +83,5 @@
 		- His wings are gone
 		- His eyes are black again
 
-- 
+- Osin and Vola both get ready to spar
+
