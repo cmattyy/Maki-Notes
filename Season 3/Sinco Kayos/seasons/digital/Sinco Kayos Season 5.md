@@ -48,4 +48,5 @@
 - Osin jumps out the window and flies down towards them
 
 - Osin: "You've been working on this for a week"
-- Osin: "Do you "
+- Osin: "What's going on?"
+- Tirok: "The overall ship is done, we just ne"
