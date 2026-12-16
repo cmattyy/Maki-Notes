@@ -87,4 +87,5 @@
 - They both chow on a bien pill and get ready
 
 - Osin charges first, appearing behind Vola
-- Vola
+- Vola sensed it and kicks Osin in the chest
+- 
