@@ -80,4 +80,6 @@
 - Sinco is watching
 	- His hair is back to pointing downwards
 	- His wings are gone
-	- His eyes are
+	- His eyes are black again
+
+- 
