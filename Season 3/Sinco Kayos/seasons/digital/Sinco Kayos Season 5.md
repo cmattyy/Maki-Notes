@@ -35,4 +35,8 @@
 - Peno has gotten more quiet
 
 - Osin looks over at her and she lets go of him
-- Osin gets out of the bed, gets his clothes back on, and leaves,
+- Osin gets out of the bed, gets his clothes back on, and leaves
+
+- Peno puts the cover over her as Osin leaves
+
+- Osin goes u
