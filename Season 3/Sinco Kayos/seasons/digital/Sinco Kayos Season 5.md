@@ -24,4 +24,5 @@
 - Whatever Osin was meant to get from the SHEL hasn't come yet
 - Mexus has primarily grown stronger
 
-- S
+- Tervi and Tirok created a power suppression wristband
+	- Primarily for 
