@@ -6,4 +6,4 @@
 - 4 days have passed since the Trump Card Duo confrontation
 - More about Sincos sickness has been discovered
 	- The Shafen is trying to work as a replacement heart
-	- The body still runs on blood
+	- The body still runs on blood, not power
