@@ -41,4 +41,6 @@
 
 - Osin goes upstairs to the 5th floor
 - Mexus is flying around the base, very giddy
+	- It feels weird seeing him so energetic
+
 - 
