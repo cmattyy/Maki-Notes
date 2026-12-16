@@ -120,4 +120,5 @@
 - Anger-Fuel reveals himself from behind Sinco
 
 - Anger-Fuel: "You pickin' favorites Osy?"
-- Osin (irrit): "Stop."
+- Osin (irritated): "Stop."
+- Sinco: "Awww, Osy got a girlfriend"
