@@ -4,4 +4,5 @@
 
 - March 11th, 3 AKA
 - 4 days have passed since the Trump Card Duo confrontation
-- More about Sincos sickness has 
+- More about Sincos sickness has been discovered
+	- The Shafen is trying to work as a replacement heart
