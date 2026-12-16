@@ -8,4 +8,5 @@
 	- The Shafen is trying to work as a replacement heart
 	- His body still runs on blood, not power
 - Whatever Osin was meant to get from the SHEL hasn't come yet
-- Mexus 
+- Mexus has primarily grown stronger
+- Tirok & Ocpi h
