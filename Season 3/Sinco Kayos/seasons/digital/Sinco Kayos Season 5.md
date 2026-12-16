@@ -75,8 +75,9 @@
 
 # Part 153
 
-- Hours have passed
-- Osin and Vola are training outside now
+- March 1th, 3 AKA
+
+- Osin and Vola are training outside
 - Sinco is watching
 	- Sincos look is different (probably because of his Posupri )
 		- His hair is back to pointing downwards
@@ -96,4 +97,5 @@
 - Vola recomposes and charges at Osin
 - Osin tries to strike Vola while they're charging at him
 - Vola ducks under Osin, causing his strike to miss and Vola kicks him upward
-- Vola grabs Osins leg before he goes up
+- Vola grabs Osins leg before he goes up too far and throws him
+- 
