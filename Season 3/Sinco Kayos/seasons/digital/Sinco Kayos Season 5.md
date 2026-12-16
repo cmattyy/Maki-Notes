@@ -85,7 +85,7 @@
 		- His eyes are black again
 
 - Osin and Vola both get ready to spar
-- They both chow on a bien pill and get ready
+- They both swallow on a bien pill and get ready
 
 - Osin charges first, appearing behind Vola
 - Vola sensed it and kicks Osin in the chest
@@ -97,4 +97,5 @@
 - Osin tries to strike Vola while they're charging at him
 - Vola ducks under Osin, causing his strike to miss and Vola kicks him upward
 - Vola grabs Osins leg before he goes up too far and throws him
-- Osin rolls on the ground
+- Osin rolls on the ground and fires 4 energy blasts at Vola
+- Vola dodges them ea
