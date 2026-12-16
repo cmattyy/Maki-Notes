@@ -6,14 +6,14 @@
 
 - 4 days have passed since the Trump Card Duo confrontation
 
-- Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy radar watch that measures it and shows a  (called a relation score / resc)
+- Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy radar watch that measures it and shows a number (called a Relation Score / Resk)
 	- Ocpi is used as the base at 1
-	- Sinco has a resc of 94 (so he's 94x Ocpis power)
-	- Mexus has a resc of 65
-	- Osin has a resc of 53
-	- Vola has a resc of 42
-	- Tervi has a resc of 0.96
 	- Tirok cannot be measured, it looks for energy from organics
+	- Sinco has a Resk of 94 (so he's 94x Ocpis power)
+	- Mexus has a Resk of 65
+	- Osin has a Resk of 53
+	- Vola has a Resk of 42
+	- Tervi has a Resk of 0.96
 
 - More about Sincos sickness has been discovered
 	- The Shafen is trying to work as a replacement heart
