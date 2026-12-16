@@ -12,4 +12,4 @@
 - Mexus has primarily grown stronger
 - Tirok & Ocpi have turned the Super Human Energy Tracker into a general energy detector that shows a numerical value (known as the relation score in this case)
 	- Ocpi is used as the base at 1
-	- Sinco is 94 times more powerful then Ocpi
+	- Sinco has a relation score of 94 (so he's 94x Ocpis power)
