@@ -23,4 +23,6 @@
 
 - Ocpi grabs a wristband from her pocket and puts it on Sinco
 - Sincos form changes
-	- His eyes go 
+	- His eyes go black
+	- His hair points goes downward again
+	- And his wings retract
