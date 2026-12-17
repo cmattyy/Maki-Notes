@@ -43,3 +43,7 @@
 
 - Ocpi puts a syringe in Sincos left arm and grabs some blood
 - It looks pretty normal, albeit darker than normal blood
+- Ocpi does the same on Sincos right arm
+- Its more darker than the left
+
+- Ocpi: "What the?"
