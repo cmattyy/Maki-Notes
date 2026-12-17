@@ -182,3 +182,5 @@
 
 - Behind the 2nd house is a glass entrance with holes in it
 - Out from is is a black mist
+
+# Part 156
