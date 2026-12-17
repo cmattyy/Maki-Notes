@@ -84,6 +84,7 @@
 - Tirok: "The Shafen makes energy, not blood"
 - Tirok: "So whatever blood he has left is infected"
 - Tirok: "And the amount of blood left in him is going down fast"
+
 - Sinco (confused): "Wait wait wait"
 - Sinco (confused): "How the fuck am I-"
 - Sinco (confused): "Wait I don't have a proper heart anymore..."
