@@ -145,4 +145,7 @@
 - Osin: "MEXUS!!"
 - Mexus: "??"
 - Osin: "It's time"
-- Mexus: "Fuc"
+
+- Mexus grumbles
+
+- Sinco gets left on the 5th floor
