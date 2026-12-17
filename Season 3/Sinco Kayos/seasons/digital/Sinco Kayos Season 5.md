@@ -18,4 +18,5 @@
 
 - Sinco giggles and falls forward into Ocpis arms
 
-- Ocpi: "We made a littl"
+- Ocpi: "I made a little something real quick while you were gone"
+- Sinco (tired): "Huh?"
