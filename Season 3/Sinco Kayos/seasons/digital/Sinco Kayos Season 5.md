@@ -49,5 +49,6 @@
 - Ocpi: "What the?"
 - Sinco: "?"
 - Ocpi: "Gimme a second"
+- Ocpi: "I need to look at this"
 
-- Ocpi 
+- Ocpi takes both blood samples and 
