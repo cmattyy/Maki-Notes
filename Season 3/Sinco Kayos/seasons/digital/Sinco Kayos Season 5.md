@@ -177,4 +177,5 @@
 - Mexus finds machinery in the 1st house that he doesn't understand
 - Osin finds a bunch of empty barrels in the 3rd house
 
-
+- Vola leaves their house first, going behind it
+- Osin and Mexus leave their houses at around the same time and follow Vola
