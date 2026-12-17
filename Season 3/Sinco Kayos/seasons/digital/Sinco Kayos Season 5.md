@@ -180,4 +180,5 @@
 - Vola leaves their house first, going behind it
 - Osin and Mexus leave their houses at around the same time and follow Vola
 
-- Behind the 2nd house is a glass entra
+- Behind the 2nd house is a glass entrance with holes in it
+- Out from is is a bloack mist
