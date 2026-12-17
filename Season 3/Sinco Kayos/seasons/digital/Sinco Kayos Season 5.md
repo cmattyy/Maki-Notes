@@ -129,5 +129,9 @@
 
 - There's darkness approaching from far north
 
-# P
+# Part 154
+
+- Osin flies back downward
+
+- Osin: "There is literally some darkness "
  
