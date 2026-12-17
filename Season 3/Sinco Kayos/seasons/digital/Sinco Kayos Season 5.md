@@ -138,3 +138,7 @@
 - Vola: "Oh fuck"
 - Sinco: "You better stack up on bien"
 - Osin: "C'mon guys"
+
+- Osin grabs Sinco and flies to The Order Bringers HQ
+- Vola grabs Anger-Fuel and does the same
+
