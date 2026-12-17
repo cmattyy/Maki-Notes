@@ -179,3 +179,5 @@
 
 - Vola leaves their house first, going behind it
 - Osin and Mexus leave their houses at around the same time and follow Vola
+
+- Behind the 2nd house is a glass entra
