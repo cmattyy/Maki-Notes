@@ -103,4 +103,5 @@
 - Ocpi: "And the speed of heart generation only got faster after you were made"
 - Sinco: "..."
 - Sinco: "None of this makes sense..."
-- Ocpi: "There's a person in this building that can point at somet
+- Ocpi: "There's a person in this building that can point at something and blow it up"
+- Ocpi: "And the fact you have an extra blood maker and can "
