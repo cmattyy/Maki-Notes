@@ -169,10 +169,10 @@
 - Vola: "The fog couldn't just come out of no where"
 - Osin: "Good idea"
 
-- Vola heads towards the center house
+- Vola heads towards the 2nd house
 - Mexus goes to the 1st house
 - Osin goes to the 3rd house
 
-- Vola finds their house with torn up walls, floor, and furniture
-- Mexus finds machinery in his hous that he doesn't understand
-- Osin finds a house 
+- Vola finds the 2nd house with torn up walls, floor, and furniture
+- Mexus finds machinery in the 1st house that he doesn't understand
+- Osin finds 
