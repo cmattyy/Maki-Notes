@@ -25,4 +25,7 @@
 - Sincos form changes
 	- His eyes go black
 	- His hair points goes downward again
-	- And his wings retract
+	- And his wings retract into his body
+
+- Sinco (tired): "Wha-"
+- Ocpi: "Power Supression wristband"
