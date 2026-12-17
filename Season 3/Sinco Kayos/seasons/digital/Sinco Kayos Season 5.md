@@ -173,4 +173,5 @@
 - Mexus goes to the 1st house
 - Osin goes to the 3rd house
 
-- Vola finds an empty 
+- Vola finds an empty house with torn up walls, floor, and furniture
+- Mexus finds a house with 
