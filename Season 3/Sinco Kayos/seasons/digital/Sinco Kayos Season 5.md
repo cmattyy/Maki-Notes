@@ -31,4 +31,6 @@
 
 - Sinco (tired): "Wha-?"
 - Ocpi: "Power Suppression Wristband"
-- Ocpi: "Work in progress but it lo"
+- Ocpi: "Work in progress but it looks like it functions"
+
+
