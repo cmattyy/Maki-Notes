@@ -68,4 +68,7 @@
 - Tiroks right hand turns into a syringe
 - Tirok sucks in a part of the right arm blood sample with the syringe
 
-- Tirok stands there 
+- Tirok stands there for a bit
+
+- Sinco (panicking): "T?"
+- Ocpi (worried): "Tirok?"
