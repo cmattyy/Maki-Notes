@@ -59,4 +59,5 @@
 - Ocpi (worried): "Uhm..."
 - Ocpi (worried): "Okay..."
 - Ocpi (worried): "So..."
-- Ocpi (worried): "Some of your blood "
+- Ocpi (worried): "Some of your blood is..."
+- Ocpi (worried): "Not blood..."
