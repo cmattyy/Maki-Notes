@@ -82,4 +82,5 @@
 - Tirok: "It's energy"
 - Ocpi (startled): "IT'S WHAT?"
 - Tirok: "The Shafen makes energy, not blood"
-- Tirok: "So"
+- Tirok: "So he got a blood infestation"
+- 
