@@ -41,9 +41,10 @@
 - March 8th, 3 AKA
 - Ocpi is doing more research on Sincos sickness today with Tirok
 
+
 - Ocpi puts a syringe in Sincos left arm and grabs some blood
 - It looks pretty normal, albeit darker than normal blood
-- Ocpi does the same on Sincos right arm
+- Ocpi does the same on Sincos right arm with another syringe
 - Its more darker than the left
 
 - Ocpi: "What the?"
@@ -63,4 +64,5 @@
 - Ocpi (worried): "Not blood..."
 - Sinco (worried): "What is it?"
 - Ocpi (worried): "That's a good fucking question"
+
 
