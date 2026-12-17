@@ -148,4 +148,5 @@
 
 - Mexus grumbles
 
-- Sinco gets left on the 5th floor
+- Sinco and Anger-Fuel gets left on the 5th floor
+- Vola and Mexu
