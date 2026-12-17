@@ -82,7 +82,7 @@
 - Tirok: "It's energy"
 - Ocpi (startled): "IT'S WHAT?"
 - Tirok: "The Shafen makes energy, not blood"
-- Tirok: "So he got a blood infestation"
+- Tirok: "So whatever "
 - Sinco (confused): "Wait wait wait"
 - Sinco (confused): "How the fuck am I-"
 - Sinco (confused): "How do I have blood????"
