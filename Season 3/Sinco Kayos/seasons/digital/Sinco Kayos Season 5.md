@@ -71,8 +71,9 @@
 - Tirok goes over to the analytical machine
 - Tiroks right hand turns into a syringe
 - Tirok sucks in a part of the right arm blood sample with the syringe
-
-- Tirok stands there for a bit
+- Tirok stands there for a bit, his eyes go black
 
 - Sinco (nervous): "T?"
 - Ocpi (worried): "Tirok?"
+
+- Tirok: "It's energy"
