@@ -52,4 +52,6 @@
 - Ocpi: "I need to look at this"
 
 - Ocpi takes the left arm blood sample and puts it in an analytical machine
-- 13% of it is an unknown e
+- 13% of it is abnormal
+- Ocpi takes the right arm blood sample and puts it in the same machine
+
