@@ -102,4 +102,5 @@
 - Ocpi: "We never got the chance to make it fast enough to where it was actually helpful"
 - Ocpi: "And the speed of heart generation only got faster after you were made"
 - Sinco: "..."
-- Sinco: "What the fuck..."
+- Sinco: "None of this makes sense..."
+- Ocpi: "There's a person in this building that can point at somet
