@@ -133,5 +133,7 @@
 
 - Osin flies back downward
 
-- Osin: "There is literally some darkness "
+- Osin: "There is some darkness going on over on the north"
+- Anger-Fuel: "Shit"
+- Vola: ""
  
