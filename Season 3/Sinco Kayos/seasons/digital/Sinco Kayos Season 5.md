@@ -163,5 +163,6 @@
 
 - Osin, Vola, and Mexus all arrive at a foggy area
 - There are dim lights in small houses below
+- Vola flies down first, Osin and Mexus fly down shortly after
 
-- Vola flies down first, 
+- Vol
