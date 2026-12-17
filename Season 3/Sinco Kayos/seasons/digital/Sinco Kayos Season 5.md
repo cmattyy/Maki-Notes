@@ -41,4 +41,5 @@
 - March 8th, 3 AKA
 - Ocpi is doing more research on Sincos sickness today
 
-- Ocpi puts a syringe in Sincos arm and grabbed some blood
+- Ocpi puts a syringe in Sincos left arm and grabs some blood
+- It looks normalish, albeit 
