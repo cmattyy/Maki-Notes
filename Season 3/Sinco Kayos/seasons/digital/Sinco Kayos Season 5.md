@@ -105,4 +105,6 @@
 - Sinco: "None of this makes sense..."
 - Ocpi: "There's a person in this building that can point at something and blow it up"
 - Ocpi: "And the fact you have an extra blood maker and can have your heart regenerated doesn't make sense?"
-- Sinco: ""
+- Sinco: "..."
+- Sinco: "Yeah"
+- Ocpi: "Jesus christ Sinco"
