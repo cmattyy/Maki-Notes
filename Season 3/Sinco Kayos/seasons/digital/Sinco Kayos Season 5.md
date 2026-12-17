@@ -54,7 +54,7 @@
 - Ocpi takes the left arm blood sample and puts it in an analytical machine
 - 13% of it is not blood
 - Ocpi takes the right arm blood sample and puts it in the same machine
-- 27% of it is not blood
+- 47% of it is not blood
 
 - Ocpi (worried): "Uhm..."
 - Ocpi (worried): "Okay..."
