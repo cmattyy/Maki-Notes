@@ -39,7 +39,7 @@
 # Part 152
 
 - March 8th, 3 AKA
-- Ocpi is doing more research on Sincos sickness today
+- Ocpi is doing more research on Sincos sickness today with Tirok
 
 - Ocpi puts a syringe in Sincos left arm and grabs some blood
 - It looks pretty normal, albeit darker than normal blood
@@ -63,4 +63,4 @@
 - Ocpi (worried): "Not blood..."
 - Sinco (worried): "What is it?"
 - Ocpi (worried): "That's a good fucking question"
-- 
+
