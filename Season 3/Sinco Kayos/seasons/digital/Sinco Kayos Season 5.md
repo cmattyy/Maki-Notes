@@ -91,4 +91,7 @@
 - Ocpi: "It doesn't work as well though"
 - Ocpi: "It just keeps your brain functional"
 - Ocpi: "Think of it like a computer sleep mode"
-- 
+- Sinco: "..."
+- Sinco: "My heart can regenerate?"
+- Ocpi: "It's a slow process"
+- Ocpi: "It's a slow process"
