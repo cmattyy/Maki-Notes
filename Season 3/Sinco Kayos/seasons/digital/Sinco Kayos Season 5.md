@@ -161,7 +161,7 @@
 
 # Part 155
 
-- Osin, Vola, and Mexus all arrive at a foggy area
+- Osin, Vola, and Mexus all arrive at a misty area
 - There are dim lights in 3 small houses below
 - Vola flies down first, Osin and Mexus fly down shortly after
 
@@ -181,4 +181,4 @@
 - Osin and Mexus leave their houses at around the same time and follow Vola
 
 - Behind the 2nd house is a glass entrance with holes in it
-- Out from is is a bloack mist
+- Out from is is a black mist
