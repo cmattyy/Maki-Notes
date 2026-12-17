@@ -84,3 +84,6 @@
 - Tirok: "The Shafen makes energy, not blood"
 - Tirok: "So he got a blood infestation"
 - Sinco: "Wait wait wait"
+- Sinco: "How the fuck am I-"
+- Sinco: "How do I have blood????"
+- 
