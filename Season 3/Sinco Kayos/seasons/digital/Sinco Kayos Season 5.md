@@ -170,4 +170,7 @@
 - Osin: "Good idea"
 
 - Vola heads towards the center house
-- Mexus goes to the 1st 
+- Mexus goes to the 1st house
+- Osin goes to the 3rd house
+
+- Vola finds an empty 
