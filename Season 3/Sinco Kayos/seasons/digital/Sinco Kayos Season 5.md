@@ -165,4 +165,5 @@
 - There are dim lights in small houses below
 - Vola flies down first, Osin and Mexus fly down shortly after
 
-- Vol
+- Vola: "The fog couldn't just come out of no where"
+- Vola: "We should probably look around"
