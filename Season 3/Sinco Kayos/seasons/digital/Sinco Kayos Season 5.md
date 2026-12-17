@@ -40,6 +40,8 @@
 
 - March 8th, 3 AKA
 
+- Osin + Vola training
+
 # Part 153
 
 - March 9th, 3 AKA
@@ -107,4 +109,4 @@
 - Ocpi: "And the fact you have an extra blood maker and can have your heart regenerated doesn't make sense?"
 - Sinco: "..."
 - Sinco: "Yeah"
-- Ocpi: "Jesus christ Sinco"
+- Ocpi: "Jesus Christ Sinco"
