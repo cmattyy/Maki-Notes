@@ -65,4 +65,5 @@
 - Ocpi (worried): "That's a good fucking question"
 
 - Tirok goes over to the analytical machine
-- Tiroks r
+- Tiroks right hand turns into a syringe
+- Tirok sucks u
