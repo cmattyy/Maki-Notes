@@ -151,4 +151,8 @@
 - Sinco and Anger-Fuel gets left on the 5th floor
 - Vola and Mexus fly north
 - Osin grabs a pouch of 6 bien pills
+- Osin flies north, catching up to Vola and Mexus
+
+- Tirok flies up to the 5th floor of the HQ
+
 - 
