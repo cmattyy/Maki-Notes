@@ -47,3 +47,7 @@
 - Its more darker than the left
 
 - Ocpi: "What the?"
+- Sinco: "?"
+- Ocpi: "Gimme a second"
+
+- Ocpi 
