@@ -10,9 +10,10 @@
 - Vola: "Went to grab Anger-Fuel"
 
 - Mexus goes downstairs
+- Tirok goes downstairs as well
 
 - Ocpi: "Sinco"
-- Sinco (tired): "Hii"
+- Sinco (tired): "Heyy"
 - Ocpi: "I'll give you this,"
 - Ocpi: "You kept your promise"
 
