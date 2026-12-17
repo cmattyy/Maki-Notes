@@ -161,4 +161,7 @@
 
 # Part 155
 
-- Osin, Vola, and Mexus all arrive at a foggy a
+- Osin, Vola, and Mexus all arrive at a foggy area
+- There are dim lights in small houses below
+
+- Vola flies down first, 
