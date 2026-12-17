@@ -13,5 +13,7 @@
 
 - Ocpi: "Sinco"
 - Sinco (tired): "Hii"
-- Ocpi: "I'll give you this"
+- Ocpi: "I'll give you this,"
 - Ocpi: "You kept your promise"
+
+- Sinco 
