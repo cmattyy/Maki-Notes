@@ -41,4 +41,4 @@
 - March 8th, 3 AKA
 - Ocpi is doing more research on Sincos sickness today
 
-- Ocpi 
+- Ocpi puts a syringe in Sincos arm and 
