@@ -160,3 +160,5 @@
 - Sinco: "What?"
 
 # Part 155
+
+- Osin, Vola, and Mexus all arrive at a foggy a
