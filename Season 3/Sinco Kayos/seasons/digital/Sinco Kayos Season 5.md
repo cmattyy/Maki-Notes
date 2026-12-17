@@ -95,4 +95,6 @@
 - Sinco: "My heart can regenerate?"
 - Ocpi: "It's a slow process"
 - Ocpi: "We never got the chance to make it fast enough to where it was actually helpful"
-- Ocpi: "And the speed of heart generation only got faster "
+- Ocpi: "And the speed of heart generation only got faster after you were made"
+- Sinco: "..."
+- Sinco: ""
