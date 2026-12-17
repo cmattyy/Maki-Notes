@@ -42,4 +42,4 @@
 - Ocpi is doing more research on Sincos sickness today
 
 - Ocpi puts a syringe in Sincos left arm and grabs some blood
-- It looks normalish, albeit 
+- It looks pretty normal, albeit darker than normal blood
