@@ -66,4 +66,4 @@
 
 - Tirok goes over to the analytical machine
 - Tiroks right hand turns into a syringe
-- Tirok sucks u
+- Tirok takes a part of the same
