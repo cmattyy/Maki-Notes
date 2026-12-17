@@ -80,4 +80,5 @@
 - Ocpi (worried): "Tirok?"
 
 - Tirok: "It's energy"
-- Ocpi (panicking): "IT'S WHAT?"
+- Ocpi (startled): "IT'S WHAT?"
+- Tirok: "The Shafen "
