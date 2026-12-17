@@ -89,4 +89,6 @@
 - Ocpi: "I forget what we call it but there's an extra blood maker inside Super-Humans"
 - Ocpi: "It's just a backup until the heart restores itself"
 - Ocpi: "It doesn't work as well though"
-- Ocpi: ""
+- Ocpi: "It just keeps your brain functional"
+- Ocpi: "Think of it like a computer sleep mode"
+- 
