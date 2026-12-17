@@ -21,4 +21,6 @@
 - Ocpi: "I made a little something real quick while you were gone"
 - Sinco (tired): "Huh?"
 
-- Ocpi grabs a wristband from her pocket and
+- Ocpi grabs a wristband from her pocket and puts it on Sinco
+- Sincos form changes
+	- His eyes go 
