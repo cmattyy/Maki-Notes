@@ -66,4 +66,6 @@
 
 - Tirok goes over to the analytical machine
 - Tiroks right hand turns into a syringe
-- Tirok takes a part of the same
+- Tirok sucks in a part of the right arm blood sample with the syringe
+
+- Tirok stands there 
