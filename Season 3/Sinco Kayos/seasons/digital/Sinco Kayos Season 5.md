@@ -175,4 +175,4 @@
 
 - Vola finds the 2nd house with torn up walls, floor, and furniture
 - Mexus finds machinery in the 1st house that he doesn't understand
-- Osin finds 
+- Osin finds a bunch of 
