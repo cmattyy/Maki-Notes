@@ -88,7 +88,7 @@
 - Sinco (confused): "How the fuck am I-"
 - Sinco (confused): "Wait I don't have a proper heart anymore..."
 - Sinco (confused): "How do I *still* have blood????"
-- Ocpi: "It's just a backup until the heart restores itself"
+- Ocpi: "Super Human bodies use less blood than regular human bodies"
 - Ocpi: "I forget what we call it but there's an extra blood maker inside Super-Humans"
 - Ocpi: "It's just a backup until the heart restores itself"
 - Ocpi: "It doesn't work as well though"
