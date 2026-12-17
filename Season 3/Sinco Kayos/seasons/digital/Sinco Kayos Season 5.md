@@ -74,6 +74,8 @@
 - Tiroks hand goes back to normal
 - Tirok looks down and starts tapping his foot
 
+- 
+
 - Sinco (nervous): "T?"
 - Ocpi (worried): "Tirok?"
 
