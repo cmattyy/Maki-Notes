@@ -162,9 +162,12 @@
 # Part 155
 
 - Osin, Vola, and Mexus all arrive at a foggy area
-- There are dim lights in small houses below
+- There are dim lights in 3 small houses below
 - Vola flies down first, Osin and Mexus fly down shortly after
 
 - Vola: "We should probably look around"
 - Vola: "The fog couldn't just come out of no where"
-- 
+- Osin: "Good idea"
+
+- Vola heads towards the center house
+- Mexus goes to the 1st 
