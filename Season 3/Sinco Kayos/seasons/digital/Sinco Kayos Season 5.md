@@ -87,4 +87,6 @@
 - Sinco: "How the fuck am I-"
 - Sinco: "How do I have blood????"
 - Ocpi: "I forget what we call it but there's an extra blood maker inside Super-Humans"
-- Ocpi: "It's just a backup until the heart rest"
+- Ocpi: "It's just a backup until the heart restores itself"
+- Ocpi: "It doesn't work as well though"
+- Ocpi: ""
