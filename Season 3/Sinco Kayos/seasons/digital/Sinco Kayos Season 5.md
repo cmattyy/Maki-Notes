@@ -7,3 +7,5 @@
 
 - Tirok: "Where's Osin?"
 - Vola: "Went to grab Anger-Fuel"
+
+- Sinco 
