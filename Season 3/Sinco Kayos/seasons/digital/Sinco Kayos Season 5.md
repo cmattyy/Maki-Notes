@@ -149,4 +149,5 @@
 - Mexus grumbles
 
 - Sinco and Anger-Fuel gets left on the 5th floor
-- Vola and Mexu
+- Vola and Mexus fly north
+- Osin grabs a 
