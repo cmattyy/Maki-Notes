@@ -16,4 +16,6 @@
 - Ocpi: "I'll give you this,"
 - Ocpi: "You kept your promise"
 
-- Sinco giggles and falls forward into Ocpis 
+- Sinco giggles and falls forward into Ocpis arms
+
+- Ocpi: "We made a littl"
