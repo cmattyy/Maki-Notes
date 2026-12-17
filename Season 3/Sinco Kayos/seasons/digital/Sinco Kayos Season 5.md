@@ -10,3 +10,8 @@
 - Vola: "Went to grab Anger-Fuel"
 
 - Mexus goes downstairs
+
+- Ocpi: "Sinco"
+- Sinco (tired): "Hii"
+- Ocpi: "I'll give you this"
+- Ocpi: "You kept your prom"
