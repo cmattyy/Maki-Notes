@@ -17,6 +17,7 @@
 - Ocpi: "You kept your promise"
 
 - Sinco giggles and falls forward into Ocpis arms
+- Vola goes downstairs
 
 - Ocpi: "I made a little something real quick while you were gone"
 - Sinco (tired): "Huh?"
@@ -27,5 +28,5 @@
 	- His hair points goes downward again
 	- And his wings retract into his body
 
-- Sinco (tired): "Wha-"
-- Ocpi: "Power Supression wristband"
+- Sinco (tired): "Wha-?"
+- Ocpi: "Power Suppression wristband"
