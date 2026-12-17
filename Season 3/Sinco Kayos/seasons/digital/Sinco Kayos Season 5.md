@@ -150,4 +150,5 @@
 
 - Sinco and Anger-Fuel gets left on the 5th floor
 - Vola and Mexus fly north
-- Osin grabs a 
+- Osin grabs a pouch of 6 bien pills
+- 
