@@ -39,7 +39,6 @@
 # Part 152
 
 - March 8th, 3 AKA
-
-- Ocpi is doing more research on Sincos sickness
+- Ocpi is doing more research on Sincos sickness today
 
 - 
