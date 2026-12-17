@@ -53,4 +53,5 @@
 
 - Ocpi takes the left arm blood sample and puts it in an analytical machine
 
-- 87% 
+- 87% Blood
+	- 92% water
