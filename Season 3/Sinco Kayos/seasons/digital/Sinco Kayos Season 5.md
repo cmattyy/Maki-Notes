@@ -51,4 +51,6 @@
 - Ocpi: "Gimme a second"
 - Ocpi: "I need to look at this"
 
-- Ocpi takes the left arm blood sample
+- Ocpi takes the left arm blood sample and puts it in an analytical machine
+
+- 
