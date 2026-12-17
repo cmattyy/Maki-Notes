@@ -30,4 +30,5 @@
 	- And his wings retract into his body
 
 - Sinco (tired): "Wha-?"
-- Ocpi: "Power Suppression wristband"
+- Ocpi: "Power Suppression Wristband"
+- Ocpi: "Work in progress but it lo"
