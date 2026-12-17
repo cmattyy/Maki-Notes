@@ -135,5 +135,6 @@
 
 - Osin: "There is some darkness going on over on the north"
 - Anger-Fuel: "Shit"
-- Vola: ""
- 
+- Vola: "Oh fuck"
+- Sinco: "You better stack up on bien"
+- Osin: "C'mon guys"
