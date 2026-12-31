@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Super World/Production/Super World Lore.md",
+                "file": "Season 3/Super World/Production/Super World Planning.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -40,7 +40,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Super World Lore"
+              "title": "Super World Planning"
             }
           }
         ],
@@ -226,11 +226,11 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "38ff71c0b42f161d",
+  "active": "cfaa2e108c896c24",
   "lastOpenFiles": [
     "Season 3/Super World/Super World.md",
-    "Season 3/Super World/Production/Super World Lore.md",
-    "Season 3/Super World/Production/Super World Lore.md",
+    "Season 3/Super World/Production/Super World Planning.md",
+    "Season 3/Super World/Production/Super World Planning.md",
     "Season 3/Super World/Story",
     "Season 3/Super World/Production",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
