@@ -8,4 +8,4 @@ Supers are Regulars with special properties that often emerge as special abiliti
 
 Unlike in Sinco Kayos these Supers are mutations that come from the natural world, Supers have been just as long as Regulars have, the world flows and functions on a special energy that can mutate a Regular and turn them into a Super overnight or after some time
 
-In this world Regulars wish to study Supers but they either 
+In this world Regulars wish to study Supers but they either evade the Regulars or are unable to be 
