@@ -6,4 +6,4 @@ Unlike in Sinco Kayos these Supers are mutations that come from the natural worl
 
 In this world Regulars wish to study Supers but they either evade the Regulars or are unable to be captured
 
-The main threat is the "Superior Regulars", a task for
+The main threat is the "Superior Regulars", a task force of Regulars with enhancements that are often technological but sometimes via biology
