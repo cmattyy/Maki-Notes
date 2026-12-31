@@ -2,8 +2,8 @@
 
 The base idea is basically Sinco Kayos without Sinco, so maybe the protag is Vola and Tirok can be replaced with some new scientist tech dude
 
-The world is filled with 'supers' and 'regulars'
+The world is filled with 'Supers' and 'Regulars'
 
-Supers are people with special properties that often emerge as special abilities
+Supers are Regulars with special properties that often emerge as special abilities
 
-Unlike in Sinco Kayos these Supers are mutations that come from th
+Unlike in Sinco Kayos these Supers are mutations that come from the natural world, Supers have been just as long as Regulars have
