@@ -4,6 +4,6 @@ The base idea is basically Sinco Kayos without Sinco, so maybe the protag is Vol
 
 The world is filled with 'supers' and 'regulars'
 
-Supers are people with enhanced biology and special properties that are often special abilities
+Supers are people with special properties that often emerge as special abilities
 
-Unlike in Sinco Kayos these Supers
+Unlike in Sinco Kayos these Supers are born
