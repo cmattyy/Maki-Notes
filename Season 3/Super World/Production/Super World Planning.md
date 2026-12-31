@@ -6,4 +6,4 @@ The world is filled with 'supers' and 'regulars'
 
 Supers are people with special properties that often emerge as special abilities
 
-Unlike in Sinco Kayos these Supers are born
+Unlike in Sinco Kayos these Supers are mutations that come from th
