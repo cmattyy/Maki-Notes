@@ -6,4 +6,4 @@ Unlike in Sinco Kayos these Supers are mutations that come from the natural worl
 
 In this world Regulars wish to study Supers but they either evade the Regulars or are unable to be captured
 
-The main threat is the Super Profection Force
+The main threat is the Super Protection Empire
