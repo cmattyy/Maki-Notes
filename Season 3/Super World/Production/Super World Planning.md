@@ -6,4 +6,4 @@ The world is filled with 'Supers' and 'Regulars'
 
 Supers are Regulars with special properties that often emerge as special abilities
 
-Unlike in Sinco Kayos these Supers are mutations that come from the natural world, Supers have been just as long as Regulars have
+Unlike in Sinco Kayos these Supers are mutations that come from the natural world, Supers have been just as long as Regulars have, the world flows and functions on a special energy that can mutate a Regula
