@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Super World/Super World.md",
+                "file": "Season 3/Super World/Lore/Untitled.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -40,7 +40,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Super World"
+              "title": "Untitled"
             }
           }
         ],
@@ -226,10 +226,13 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "38ff71c0b42f161d",
+  "active": "cfaa2e108c896c24",
   "lastOpenFiles": [
-    "Season 3/Sinco Kayos/Sinco Kayos.md",
     "Season 3/Super World/Super World.md",
+    "Season 3/Super World/Lore/Untitled.md",
+    "Season 3/Super World/Story",
+    "Season 3/Super World/Lore",
+    "Season 3/Sinco Kayos/Sinco Kayos.md",
     "Season 3/Matty Season 3.md",
     "Season 3/Super World",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 5.md",
@@ -255,7 +258,6 @@
     "Season 2/KesVerse/Stories/KesVerse Doc.md",
     "Season 2/KesVerse/Organizers/KesVerse Season 1.md",
     "Season 2/KesVerse/Stories/Season 1/A Dark Time.md",
-    "Season 2/KesVerse/Organizers/KesVerse Seasons.md",
     "Season 3/Sinco Kayos/lore",
     "Season 3/Sinco Kayos/seasons",
     "Season 3/Sinco Kayos/seasons/physical/season 1/37.jpg",
@@ -272,8 +274,6 @@
     "Season 3/Sinco Kayos/seasons/physical",
     "Season 3/Sinco Kayos/seasons/digital",
     "Season 3/Sinco Kayos",
-    "Season 3/Sinco Kayos/digital/digital",
-    "img",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "Season 2/KesVerse/Untitled.canvas",
