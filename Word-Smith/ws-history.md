@@ -9,7 +9,7 @@ like outside them.
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-31 | 134 | 11 | 123 |
+| 2026-12-31 | 137 | 14 | 123 |
 | 2026-12-17 | 597 | 896 | -299 |
 | 2026-12-16 | 1166 | 411 | 755 |
 | 2026-12-12 | 247 | 53 | 194 |
@@ -30,7 +30,7 @@ like outside them.
 
 | Date | Note | Added | Deleted | Net |
 | --- | --- | ---: | ---: | ---: |
-| 2026-12-31 | Season 3/Super World/Production/Super World Planning.md | 133 | 11 | 122 |
+| 2026-12-31 | Season 3/Super World/Production/Super World Planning.md | 136 | 14 | 122 |
 | 2026-12-31 | Season 3/Super World/Super World.md | 1 | 0 | 1 |
 | 2026-12-17 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 5.md | 597 | 896 | -299 |
 | 2026-12-16 | Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md | 20 | 0 | 20 |
