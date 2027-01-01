@@ -51,7 +51,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Wizard World/Story/Untitled.md",
+                "file": "Season 3/Wizard World/Story/Wizard World Story.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -68,7 +68,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Wizard World Story"
             }
           }
         ],
@@ -256,8 +256,8 @@
   },
   "active": "90daf10d53da51f9",
   "lastOpenFiles": [
+    "Season 3/Wizard World/Story/WWE1.md",
     "Season 3/Wizard World/Story/Wizard World Story.md",
-    "Season 3/Wizard World/Story/Untitled.md",
     "Season 3/Wizard World/Wizard World.md",
     "Season 3/Matty Season 3.md",
     "Season 3/Wizard World/Production/Wizard World Production.md",
