@@ -28,7 +28,9 @@
                 "file": "Season 3/Super World/Production/Super World Planning.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -42,9 +44,21 @@
               "icon": "lucide-file",
               "title": "Super World Planning"
             }
+          },
+          {
+            "id": "90daf10d53da51f9",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -226,7 +240,7 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "cfaa2e108c896c24",
+  "active": "90daf10d53da51f9",
   "lastOpenFiles": [
     "Season 3/Super World/Super World.md",
     "Season 3/Super World/Production/Super World Planning.md",
