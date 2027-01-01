@@ -5,11 +5,11 @@ finds it by the markers below, anywhere in the vault. Counts only, never
 your text. Everything between the markers is rewritten; write what you
 like outside them.
 
-### 2026 — 16 days, +31,005 net
+### 2026 — 16 days, +31,010 net
 
 | Date | Added | Deleted | Net |
 | --- | ---: | ---: | ---: |
-| 2026-12-31 | 257 | 17 | 240 |
+| 2026-12-31 | 262 | 17 | 245 |
 | 2026-12-17 | 597 | 896 | -299 |
 | 2026-12-16 | 1166 | 411 | 755 |
 | 2026-12-12 | 247 | 53 | 194 |
@@ -35,7 +35,8 @@ like outside them.
 | 2026-12-31 | Season 3/Super World/Super World.md | 4 | 0 | 4 |
 | 2026-12-31 | Season 3/Wizard World/Production/WW Idea.md | 84 | 0 | 84 |
 | 2026-12-31 | Season 3/Wizard World/Production/Wizard World Production.md | 5 | 1 | 4 |
-| 2026-12-31 | Season 3/Wizard World/Wizard World.md | 5 | 0 | 5 |
+| 2026-12-31 | Season 3/Wizard World/Story/Wizard World Story.md | 2 | 0 | 2 |
+| 2026-12-31 | Season 3/Wizard World/Wizard World.md | 8 | 0 | 8 |
 | 2026-12-17 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 5.md | 597 | 896 | -299 |
 | 2026-12-16 | Season 3/Sinco Kayos/seasons/Sinco Kayos Seasons.md | 20 | 0 | 20 |
 | 2026-12-16 | Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 4.md | 17 | 170 | -153 |
