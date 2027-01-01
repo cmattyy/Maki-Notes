@@ -51,7 +51,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Wizard World/Production/Wizard World Idea.md",
+                "file": "Season 3/Wizard World/Production/Wizard World Production.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -68,7 +68,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Wizard World Idea"
+              "title": "Wizard World Production"
             }
           }
         ],
@@ -256,8 +256,9 @@
   },
   "active": "90daf10d53da51f9",
   "lastOpenFiles": [
-    "Season 3/Wizard World/Wizard World.md",
     "Season 3/Wizard World/Production/Wizard World Idea.md",
+    "Season 3/Wizard World/Production/Wizard World Production.md",
+    "Season 3/Wizard World/Wizard World.md",
     "Season 3/Wizard World/Production",
     "Season 3/Wizard World/Story",
     "Season 3/Matty Season 3.md",
@@ -288,7 +289,6 @@
     "Season 2/KesVerse/Worldbuilding/Ige/Ige Development.md",
     "Season 2/KesVerse/KesVerse.md",
     "Season 2/KesVerse/Stories/KesVerse Timeline.md",
-    "Season 2/KesVerse/Stories/KesVerse Doc.md",
     "Season 3/Sinco Kayos/lore",
     "Season 3/Sinco Kayos/seasons",
     "Season 3/Sinco Kayos/seasons/physical/season 1/37.jpg",
