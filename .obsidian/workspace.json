@@ -49,12 +49,26 @@
             "id": "90daf10d53da51f9",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.16.2"
+                "file": "Season 3/Wizard World/Untitled.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
+              "icon": "lucide-file",
+              "title": "Untitled"
             }
           }
         ],
@@ -240,16 +254,16 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "38ff71c0b42f161d",
+  "active": "90daf10d53da51f9",
   "lastOpenFiles": [
-    "Season 3/Wizard",
+    "Season 3/Matty Season 3.md",
+    "Season 3/Wizard World/Untitled.md",
     "Season 3/Super World/Super World.md",
     "Season 3/Super World/Production/Super World Planning.md",
-    "Season 3/Super World/Production/Super World Planning.md",
+    "Season 3/Wizard World",
     "Season 3/Super World/Story",
     "Season 3/Super World/Production",
     "Season 3/Sinco Kayos/Sinco Kayos.md",
-    "Season 3/Matty Season 3.md",
     "Season 3/Super World",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 5.md",
     "Season 3/Sinco Kayos/seasons/digital/Sinco Kayos Season 4.md",
@@ -287,7 +301,6 @@
     "Season 3/Sinco Kayos/seasons/physical/season 1",
     "Season 3/Sinco Kayos/seasons/physical",
     "Season 3/Sinco Kayos/seasons/digital",
-    "Season 3/Sinco Kayos",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "Season 2/KesVerse/Untitled.canvas",
