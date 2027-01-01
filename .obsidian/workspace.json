@@ -51,7 +51,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Season 3/Wizard World/Wizard World.md",
+                "file": "Season 3/Wizard World/Production/Wizard World Production.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -68,7 +68,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Wizard World"
+              "title": "Wizard World Production"
             }
           }
         ],
@@ -254,12 +254,12 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "90daf10d53da51f9",
+  "active": "38ff71c0b42f161d",
   "lastOpenFiles": [
-    "Season 3/Wizard World/Production/Wizard World Production.md",
-    "Season 3/Wizard World/Wizard World.md",
-    "Season 3/Matty Season 3.md",
     "Season 3/Wizard World/Production/WW Idea.md",
+    "Season 3/Wizard World/Wizard World.md",
+    "Season 3/Wizard World/Production/Wizard World Production.md",
+    "Season 3/Matty Season 3.md",
     "Season 3/Wizard World/Production",
     "Season 3/Wizard World/Story",
     "Season 3/Super World/Super World.md",
